@@ -1,0 +1,609 @@
+*************************************************************
+FileName = eos26_chip_breakout.GBR
+AutoAperture = True
+*************************************************************
+Generating : Drill Drawing
+      File : eos26_chip_breakout.GD1
+
+    Adding Drill Pair : TopLayer-BottomLayer
+
+    Adding Layer      : DrillDrawing
+
+
+Used DCodes :
+    D14
+    D54
+*************************************************************
+
+*************************************************************
+Generating : Drill Drawing
+      File : eos26_chip_breakout.GD2
+
+    Adding Drill Pair : TopLayer-Midlayer1
+
+    Adding Layer      : DrillDrawing
+
+
+Used DCodes :
+    D14
+*************************************************************
+
+*************************************************************
+Generating : Drill Drawing
+      File : eos26_chip_breakout.GD3
+
+    Adding Drill Pair : [uVia]TopLayer-Midlayer1
+
+    Adding Layer      : DrillDrawing
+
+
+Used DCodes :
+    D14
+*************************************************************
+
+*************************************************************
+Generating : Drill Drawing
+      File : eos26_chip_breakout.GD4
+
+    Adding Drill Pair : Midlayer1-Midlayer2
+
+    Adding Layer      : DrillDrawing
+
+
+Used DCodes :
+    D14
+*************************************************************
+
+*************************************************************
+Generating : Drill Drawing
+      File : eos26_chip_breakout.GD5
+
+    Adding Drill Pair : [uVia]Midlayer1-Midlayer2
+
+    Adding Layer      : DrillDrawing
+
+
+Used DCodes :
+    D14
+*************************************************************
+
+*************************************************************
+Generating : Drill Drawing
+      File : eos26_chip_breakout.GD6
+
+    Adding Drill Pair : Midlayer1-Midlayer4
+
+    Adding Layer      : DrillDrawing
+
+
+Used DCodes :
+    D14
+*************************************************************
+
+*************************************************************
+Generating : Drill Drawing
+      File : eos26_chip_breakout.GD7
+
+    Adding Drill Pair : Midlayer2-Midlayer3
+
+    Adding Layer      : DrillDrawing
+
+
+Used DCodes :
+    D14
+*************************************************************
+
+*************************************************************
+Generating : Drill Drawing
+      File : eos26_chip_breakout.GD8
+
+    Adding Drill Pair : [uVia]Midlayer3-Midlayer4
+
+    Adding Layer      : DrillDrawing
+
+
+Used DCodes :
+    D14
+*************************************************************
+
+*************************************************************
+Generating : Drill Drawing
+      File : eos26_chip_breakout.GD9
+
+    Adding Drill Pair : Midlayer4-BottomLayer
+
+    Adding Layer      : DrillDrawing
+
+
+Used DCodes :
+    D14
+*************************************************************
+
+*************************************************************
+Generating : Drill Guide
+      File : eos26_chip_breakout.GG1
+
+    Adding Drill Pair : TopLayer-BottomLayer
+
+    Adding Layer      : DrillGuide
+
+
+Used DCodes :
+    D14
+*************************************************************
+
+*************************************************************
+Generating : Drill Guide
+      File : eos26_chip_breakout.GG2
+
+    Adding Drill Pair : TopLayer-Midlayer1
+
+    Adding Layer      : DrillGuide
+
+
+Used DCodes :
+    D14
+*************************************************************
+
+*************************************************************
+Generating : Drill Guide
+      File : eos26_chip_breakout.GG3
+
+    Adding Drill Pair : [uVia]TopLayer-Midlayer1
+
+    Adding Layer      : DrillGuide
+
+
+Used DCodes :
+    D14
+*************************************************************
+
+*************************************************************
+Generating : Drill Guide
+      File : eos26_chip_breakout.GG4
+
+    Adding Drill Pair : Midlayer1-Midlayer2
+
+    Adding Layer      : DrillGuide
+
+
+Used DCodes :
+    D14
+*************************************************************
+
+*************************************************************
+Generating : Drill Guide
+      File : eos26_chip_breakout.GG5
+
+    Adding Drill Pair : [uVia]Midlayer1-Midlayer2
+
+    Adding Layer      : DrillGuide
+
+
+Used DCodes :
+    D14
+*************************************************************
+
+*************************************************************
+Generating : Drill Guide
+      File : eos26_chip_breakout.GG6
+
+    Adding Drill Pair : Midlayer1-Midlayer4
+
+    Adding Layer      : DrillGuide
+
+
+Used DCodes :
+    D14
+*************************************************************
+
+*************************************************************
+Generating : Drill Guide
+      File : eos26_chip_breakout.GG7
+
+    Adding Drill Pair : Midlayer2-Midlayer3
+
+    Adding Layer      : DrillGuide
+
+
+Used DCodes :
+    D14
+*************************************************************
+
+*************************************************************
+Generating : Drill Guide
+      File : eos26_chip_breakout.GG8
+
+    Adding Drill Pair : [uVia]Midlayer3-Midlayer4
+
+    Adding Layer      : DrillGuide
+
+
+Used DCodes :
+    D14
+*************************************************************
+
+*************************************************************
+Generating : Drill Guide
+      File : eos26_chip_breakout.GG9
+
+    Adding Drill Pair : Midlayer4-BottomLayer
+
+    Adding Layer      : DrillGuide
+
+
+Used DCodes :
+    D14
+*************************************************************
+
+*************************************************************
+Generating : BottomSolder
+      File : eos26_chip_breakout.GBS
+
+    Adding Layer      : BottomSolder
+
+    Adding Layer      : BottomLayer
+
+    Adding Layer      : MultiLayer
+
+
+Used DCodes :
+    D18
+    D28
+    D29
+    D30
+    D47
+    D48
+    D49
+    D50
+*************************************************************
+
+*************************************************************
+Generating : TopSolder
+      File : eos26_chip_breakout.GTS
+
+    Adding Layer      : TopSolder
+
+    Adding Layer      : TopLayer
+
+    Adding Layer      : MultiLayer
+
+
+Used DCodes :
+    D18
+    D24
+    D25
+    D26
+    D27
+    D28
+    D29
+    D30
+*************************************************************
+
+*************************************************************
+Generating : BottomPaste
+      File : eos26_chip_breakout.GBP
+
+    Adding Layer      : BottomPaste
+
+    Adding Layer      : BottomLayer
+
+    Adding Layer      : MultiLayer
+
+
+Used DCodes :
+    D18
+    D40
+    D41
+    D42
+    D43
+*************************************************************
+
+*************************************************************
+Generating : TopPaste
+      File : eos26_chip_breakout.GTP
+
+    Adding Layer      : TopPaste
+
+    Adding Layer      : TopLayer
+
+    Adding Layer      : MultiLayer
+
+
+Used DCodes :
+    D18
+    D19
+    D20
+    D21
+    D22
+    D23
+*************************************************************
+
+*************************************************************
+Generating : TopOverlay
+      File : eos26_chip_breakout.GTO
+
+    Adding Layer      : TopOverlay
+
+
+Used DCodes :
+    D10
+    D11
+    D12
+    D13
+    D14
+    D15
+    D16
+    D17
+    D18
+*************************************************************
+
+*************************************************************
+Generating : Mechanical6
+      File : eos26_chip_breakout.GM6
+
+    Adding Layer      : Mechanical6
+
+
+Used DCodes :
+*************************************************************
+
+*************************************************************
+Generating : Mechanical2
+      File : eos26_chip_breakout.GM2
+
+    Adding Layer      : Mechanical2
+
+
+Used DCodes :
+*************************************************************
+
+*************************************************************
+Generating : Top Pad Master
+      File : eos26_chip_breakout.GPT
+
+    Adding Layer      : TopLayer
+
+    Adding Layer      : MultiLayer
+
+
+Used DCodes :
+    D19
+    D20
+    D21
+    D22
+    D23
+    D29
+    D34
+*************************************************************
+
+*************************************************************
+Generating : Mechanical4
+      File : eos26_chip_breakout.GM4
+
+    Adding Layer      : Mechanical4
+
+
+Used DCodes :
+    D11
+    D12
+    D16
+    D18
+    D39
+    D52
+*************************************************************
+
+*************************************************************
+Generating : Mechanical1
+      File : eos26_chip_breakout.GM1
+
+    Adding Layer      : Mechanical1
+
+
+Used DCodes :
+*************************************************************
+
+*************************************************************
+Generating : Bottom Pad Master
+      File : eos26_chip_breakout.GPB
+
+    Adding Layer      : BottomLayer
+
+    Adding Layer      : MultiLayer
+
+
+Used DCodes :
+    D23
+    D29
+    D34
+    D40
+    D41
+    D42
+    D43
+*************************************************************
+
+*************************************************************
+Generating : Mechanical13
+      File : eos26_chip_breakout.GM13
+
+    Adding Layer      : Mechanical13
+
+
+Used DCodes :
+    D53
+*************************************************************
+
+*************************************************************
+Generating : BottomLayer
+      File : eos26_chip_breakout.GBL
+
+    Adding Layer      : BottomLayer
+
+    Adding Layer      : MultiLayer
+
+
+Used DCodes :
+    D12
+    D19
+    D23
+    D29
+    D31
+    D32
+    D34
+    D35
+    D36
+    D39
+    D40
+    D41
+    D42
+    D43
+    D44
+    D45
+    D46
+*************************************************************
+
+*************************************************************
+Generating : Mechanical15
+      File : eos26_chip_breakout.GM15
+
+    Adding Layer      : Mechanical15
+
+
+Used DCodes :
+    D51
+    D53
+*************************************************************
+
+*************************************************************
+Generating : Midlayer4
+      File : eos26_chip_breakout.G4
+
+    Adding Layer      : Midlayer4
+
+    Adding Layer      : MultiLayer
+
+
+Used DCodes :
+    D12
+    D19
+    D34
+    D35
+    D36
+    D38
+*************************************************************
+
+*************************************************************
+Generating : Mechanical3
+      File : eos26_chip_breakout.GM3
+
+    Adding Layer      : Mechanical3
+
+
+Used DCodes :
+    D51
+*************************************************************
+
+*************************************************************
+Generating : KeepOutLayer
+      File : eos26_chip_breakout.GKO
+
+    Adding Layer      : KeepOutLayer
+
+
+Used DCodes :
+*************************************************************
+
+*************************************************************
+Generating : Midlayer3
+      File : eos26_chip_breakout.G3
+
+    Adding Layer      : Midlayer3
+
+    Adding Layer      : MultiLayer
+
+
+Used DCodes :
+    D12
+    D19
+    D35
+    D38
+*************************************************************
+
+*************************************************************
+Generating : BottomOverlay
+      File : eos26_chip_breakout.GBO
+
+    Adding Layer      : BottomOverlay
+
+
+Used DCodes :
+    D10
+    D12
+    D15
+    D16
+    D17
+*************************************************************
+
+*************************************************************
+Generating : Midlayer2
+      File : eos26_chip_breakout.G2
+
+    Adding Layer      : Midlayer2
+
+    Adding Layer      : MultiLayer
+
+
+Used DCodes :
+    D12
+    D19
+    D35
+    D36
+    D38
+    D39
+*************************************************************
+
+*************************************************************
+Generating : Midlayer1
+      File : eos26_chip_breakout.G1
+
+    Adding Layer      : Midlayer1
+
+    Adding Layer      : MultiLayer
+
+
+Used DCodes :
+    D12
+    D19
+    D34
+    D35
+    D36
+    D37
+    D38
+*************************************************************
+
+*************************************************************
+Generating : TopLayer
+      File : eos26_chip_breakout.GTL
+
+    Adding Layer      : TopLayer
+
+    Adding Layer      : MultiLayer
+
+
+Used DCodes :
+    D12
+    D18
+    D19
+    D20
+    D21
+    D22
+    D23
+    D29
+    D31
+    D32
+    D33
+    D34
+    D35
+    D36
+*************************************************************
+

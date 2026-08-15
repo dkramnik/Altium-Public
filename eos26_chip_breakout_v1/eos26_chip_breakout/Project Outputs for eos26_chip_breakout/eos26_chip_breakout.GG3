@@ -1,0 +1,16 @@
+G04*
+G04 #@! TF.GenerationSoftware,Altium Limited,Altium Designer,19.1.7 (138)*
+G04*
+G04 Layer_Color=128*
+%FSLAX24Y24*%
+%MOIN*%
+G70*
+G01*
+G75*
+%ADD14C,0.0020*%
+D14*
+X180Y5850D02*
+X220D01*
+X200Y5830D02*
+Y5870D01*
+M02*

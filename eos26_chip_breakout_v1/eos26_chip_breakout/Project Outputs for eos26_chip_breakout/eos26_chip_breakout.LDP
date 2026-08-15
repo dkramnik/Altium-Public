@@ -1,0 +1,10 @@
+Layer Pairs Export File for PCB: C:\Users\Admin\Documents\BWRC\PCB\eos26_chip_breakout\eos26_chip_breakout.PcbDoc
+LayersSetName=Top_Bot_Plated_Thru_Holes|DrillFile=eos26_chip_breakout-plated.txt|DrillLayers=gtl,g1,g2,g3,g4,gbl
+LayersSetName=Top_Midlayer1_Blind_Vias|DrillFile=|DrillLayers=gtl,g1
+LayersSetName=Midlayer1_Midlayer2_Buried_Vias|DrillFile=|DrillLayers=g1,g2
+LayersSetName=Midlayer1_Midlayer4_Buried_Vias|DrillFile=|DrillLayers=g1,g2,g3,g4
+LayersSetName=Midlayer2_Midlayer3_Buried_Vias|DrillFile=|DrillLayers=g2,g3
+LayersSetName=Midlayer4_Bot_Blind_Vias|DrillFile=|DrillLayers=g4,gbl
+LayersSetName=Top_Midlayer1_Blind_Vias|DrillFile=|DrillLayers=gtl,g1
+LayersSetName=Midlayer1_Midlayer2_Buried_Vias|DrillFile=|DrillLayers=g1,g2
+LayersSetName=Midlayer3_Midlayer4_Buried_Vias|DrillFile=|DrillLayers=g3,g4

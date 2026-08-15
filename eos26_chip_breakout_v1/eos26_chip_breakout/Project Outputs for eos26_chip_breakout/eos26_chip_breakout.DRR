@@ -1,0 +1,95 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: eos26_chip_breakout.PcbDoc   1/14/2020  11:36:49 PM
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : TopLayer to BottomLayer
+ASCII Plated RoundHoles File : eos26_chip_breakout-Plated.TXT
+EIA File   : eos26_chip_breakout.DRL
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T2      6mil (0.152mm)                                            Round             2         PTH        0.00inch (0.00mm)
+T3      10mil (0.254mm)                                           Round             221       PTH        0.00inch (0.00mm)
+T4      32mil (0.813mm)                                           Round             172       PTH        0.00inch (0.00mm)
+T5      150mil (3.81mm)                                           Round             4         PTH        0.00inch (0.00mm)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              399
+Layer Pair : TopLayer to Midlayer1
+ASCII Plated RoundHoles File : eos26_chip_breakout-Plated.TX1
+EIA File   : eos26_chip_breakout.DR1
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      4mil (0.102mm)                                            Round             96        PTH        0.00inch (0.00mm)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              96
+Layer Pair : Midlayer1 to Midlayer2
+ASCII Plated RoundHoles File : eos26_chip_breakout-Plated.TX3
+EIA File   : eos26_chip_breakout.DR3
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      4mil (0.102mm)                                            Round             45        PTH        0.00inch (0.00mm)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              45
+Layer Pair : Midlayer1 to Midlayer4
+ASCII Plated RoundHoles File : eos26_chip_breakout-Plated.TX5
+EIA File   : eos26_chip_breakout.DR5
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T2      6mil (0.152mm)                                            Round             209       PTH        0.00inch (0.00mm)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              209
+Layer Pair : Midlayer2 to Midlayer3
+ASCII Plated RoundHoles File : eos26_chip_breakout-Plated.TX6
+EIA File   : eos26_chip_breakout.DR6
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T2      6mil (0.152mm)                                            Round             16        PTH        0.00inch (0.00mm)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              16
+Layer Pair : Midlayer4 to BottomLayer
+ASCII Plated RoundHoles File : eos26_chip_breakout-Plated.TX8
+EIA File   : eos26_chip_breakout.DR8
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      4mil (0.102mm)                                            Round             186       PTH        0.00inch (0.00mm)
+T2      6mil (0.152mm)                                            Round             1         PTH        0.00inch (0.00mm)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              187
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              952
+MicroVia : TopLayer to Midlayer1
+ASCII Plated RoundHoles File : eos26_chip_breakout-Plated.TX10
+EIA File   : eos26_chip_breakout-MicroVia.DR10
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      4mil (0.102mm)                                            Round             1         PTH        0.00inch (0.00mm)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              1
+MicroVia : Midlayer1 to Midlayer2
+ASCII Plated RoundHoles File : eos26_chip_breakout-Plated.TX12
+EIA File   : eos26_chip_breakout-MicroVia.DR12
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      4mil (0.102mm)                                            Round             12        PTH        0.00inch (0.00mm)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              12
+MicroVia : Midlayer3 to Midlayer4
+ASCII Plated RoundHoles File : eos26_chip_breakout-Plated.TX15
+EIA File   : eos26_chip_breakout-MicroVia.DR15
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      4mil (0.102mm)                                            Round             11        PTH        0.00inch (0.00mm)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              11
+----------------------------------------------------------------------------------------------------------------------------------
+MicroVia Totals                                                                     24
+
+Total Processing Time (hh:mm:ss) : 00:00:00

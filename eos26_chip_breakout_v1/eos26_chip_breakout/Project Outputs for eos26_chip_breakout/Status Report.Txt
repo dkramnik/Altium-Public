@@ -1,0 +1,30 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : Project [eos26_chip_breakout.PrjPcb]
+   Generated File[eos26_chip_breakout-Plated.TXT]
+   Generated File[eos26_chip_breakout.DRL]
+   Generated File[eos26_chip_breakout-Plated.TX1]
+   Generated File[eos26_chip_breakout.DR1]
+   Generated File[eos26_chip_breakout-Plated.TX3]
+   Generated File[eos26_chip_breakout.DR3]
+   Generated File[eos26_chip_breakout-Plated.TX5]
+   Generated File[eos26_chip_breakout.DR5]
+   Generated File[eos26_chip_breakout-Plated.TX6]
+   Generated File[eos26_chip_breakout.DR6]
+   Generated File[eos26_chip_breakout-Plated.TX8]
+   Generated File[eos26_chip_breakout.DR8]
+   Generated File[eos26_chip_breakout-Plated.TX10]
+   Generated File[eos26_chip_breakout-MicroVia.DR10]
+   Generated File[eos26_chip_breakout-Plated.TX12]
+   Generated File[eos26_chip_breakout-MicroVia.DR12]
+   Generated File[eos26_chip_breakout-Plated.TX15]
+   Generated File[eos26_chip_breakout-MicroVia.DR15]
+   Generated File[eos26_chip_breakout-BoardEdgeRout.TXT]
+   Generated File[eos26_chip_breakout.LDP]
+   Generated File[eos26_chip_breakout.DRR]
+
+
+Files Generated   : 21
+Documents Printed : 0
+
+Finished Output Generation At 11:36:49 PM On 1/14/2020
