@@ -1,0 +1,10 @@
+Comment,Description,Designator,Footprint,LibRef,Quantity
+
+"CAP 100nF 6.3V 0603(1608)","CAP 100nF 6.3V ±20% 0603 (1608 Metric) Thickness 1mm SMD","C1, C2, C3, C4, C5, C6, C7, C8, C11, C12, C13, C14, C15, C16, C17, C18, C19, C20, C21, C22, C23, C24, C25, C26, C27, C28, C29, C30, C31, C32","CAPC0603(1608)100_L","CMP-1035-02577-1","30"
+"GRM155R71C104KA88D","Chip Capacitor, 0.1 uF, +/- 10%, 16 V, -55 to 125 degC, 0402 (1005 Metric), RoHS, Tape and Reel","C9, C10","CAPC1005X55X25ML05T10","CMP-2100-03641-1","2"
+"eos26_bare_die_flip_chip","","IC1","eos26_bare_die_flip_chip","eos26_bare_die_flip_chip","1"
+"EOS34_DEVICE","","IC2","EOS34_device","EOS34_DEVICE","1"
+"32K145-400L5","SMA Right Angle Jack, Edge Mount, Up to 18 GHz, -55 to 155 degC","J1, J2, J3","ROS-32K145-400L5_V","CMP-0751-00004-2","3"
+"SMP","","J4, J5, J6, J7, J8, J9, J10, J11, J12, J13, J14, J15, J16, J17","MiniSMP","SMP","14"
+"FC0402E50R0BST1","","R1, R2, R3","RESC1106X38X25LL20","CMP-2002-03627-1","3"
+"pga_socket_208_highspeed_cutout","","X1","pga_socket_208pin_highspeed_cutout","pga_socket_208_highspeed_cutout","1"

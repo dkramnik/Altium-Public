@@ -1,0 +1,13 @@
+Output: Gerber Files
+Type  : Gerber
+From  : Variant [[No Variations]] of Project [eos26_chip_breakout_rev2.PrjPcb]
+   Generated File[eos26_chip_breakout_rev2.GTS]
+   Generated File[eos26_chip_breakout_rev2.RUL]
+   Generated File[eos26_chip_breakout_rev2.EXTREP]
+   Generated File[eos26_chip_breakout_rev2.REP]
+
+
+Files Generated   : 4
+Documents Printed : 0
+
+Finished Output Generation At 8:20:31 PM On 9/17/2026

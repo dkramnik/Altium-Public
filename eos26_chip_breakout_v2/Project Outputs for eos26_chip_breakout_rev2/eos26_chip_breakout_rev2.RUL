@@ -1,0 +1,9 @@
+DRC Rules Export File for PCB: C:\Users\danie\OneDrive\Documents\GitHub\Altium-Public\eos26_chip_breakout_v2\eos26_chip_breakout_rev2.PcbDoc
+RuleKind=Width|RuleName=Schematic Width Constraint_1|Scope=Board|Minimum=4.80
+RuleKind=MinimumAnnularRing|RuleName=MinimumAnnularRing|Scope=Board|Minimum=1.50
+RuleKind=Width|RuleName=Schematic Width Constraint|Scope=Board|Minimum=4.80
+RuleKind=ShortCircuit|RuleName=ShortCircuit|Scope=Board|Allowed=0
+RuleKind=SolderMaskExpansion|RuleName=SolderMaskExpansion|Scope=Board|Minimum=2.00
+RuleKind=SolderMaskExpansion|RuleName=SolderMaskExpansion_1|Scope=Board|Minimum=4.00
+RuleKind=Width|RuleName=Width|Scope=Board|Minimum=3.00
+RuleKind=Clearance|RuleName=Clearance|Scope=Board|Minimum=3.00

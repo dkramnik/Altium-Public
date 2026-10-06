@@ -1,0 +1,25 @@
+*************************************************************
+FileName = eos26_chip_breakout_rev2.GBR
+AutoAperture = True
+*************************************************************
+Generating : TopSolder
+      File : eos26_chip_breakout_rev2.GTS
+
+    Adding Layer      : TopSolder
+
+    Adding Layer      : TopLayer
+
+    Adding Layer      : MultiLayer
+
+
+Used DCodes :
+    D10
+    D11
+    D12
+    D13
+    D14
+    D15
+    D16
+    D17
+*************************************************************
+

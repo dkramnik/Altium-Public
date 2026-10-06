@@ -1,0 +1,10 @@
+Layer Pairs Export File for PCB: C:\Users\danie\OneDrive\Documents\GitHub\Altium-Public\eos26_chip_breakout_v2\eos26_chip_breakout_rev2.PcbDoc
+LayersSetName=Top_Bot_Thru_Holes|DrillFile=eos26_chip_breakout_rev2.txt|DrillLayers=gtl,g1,g2,g3,g4,gbl
+LayersSetName=Top_Midlayer1_Blind_Vias|DrillFile=eos26_chip_breakout_rev2.tx1|DrillLayers=gtl,g1
+LayersSetName=Midlayer1_Midlayer2_Buried_Vias|DrillFile=eos26_chip_breakout_rev2.tx3|DrillLayers=g1,g2
+LayersSetName=Midlayer1_Midlayer4_Buried_Vias|DrillFile=eos26_chip_breakout_rev2.tx5|DrillLayers=g1,g2,g3,g4
+LayersSetName=Midlayer2_Midlayer3_Buried_Vias|DrillFile=eos26_chip_breakout_rev2.tx6|DrillLayers=g2,g3
+LayersSetName=Midlayer4_Bot_Blind_Vias|DrillFile=eos26_chip_breakout_rev2.tx8|DrillLayers=g4,gbl
+LayersSetName=Top_Midlayer1_Blind_Vias|DrillFile=eos26_chip_breakout_rev2.tx10|DrillLayers=gtl,g1
+LayersSetName=Midlayer1_Midlayer2_Buried_Vias|DrillFile=eos26_chip_breakout_rev2.tx12|DrillLayers=g1,g2
+LayersSetName=Midlayer3_Midlayer4_Buried_Vias|DrillFile=eos26_chip_breakout_rev2.tx15|DrillLayers=g3,g4
